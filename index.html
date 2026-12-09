@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Pricing Cards</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="pricing">
+    <h1>Choose Your Plan</h1>
+    <p>Simple pricing for everyone</p>
+
+    <div class="toggle">
+        <button id="monthly" class="active"
+                aria-pressed="true">Monthly</button>
+        <button id="yearly"
+                aria-pressed="false">Yearly</button>
+    </div>
+
+    <div class="cards">
+
+        <article class="card">
+            <h2>Starter</h2>
+            <p>Perfect for beginners</p>
+            <h1 class="price"
+                data-monthly="499"
+                data-yearly="4790">₹499</h1>
+            <p class="unit">per month</p>
+            <ul>
+                <li>5 Projects</li>
+                <li>Basic Support</li>
+                <li>10 GB Storage</li>
+                <li>Email Access</li>
+                <li>Basic Features</li>
+            </ul>
+            <button class="choose">Get Started</button>
+        </article>
+
+        <article class="card popular">
+            <span class="ribbon">POPULAR</span>
+            <h2>Pro</h2>
+            <p>Best for professionals</p>
+            <h1 class="price"
+                data-monthly="999"
+                data-yearly="9590">₹999</h1>
+            <p class="unit">per month</p>
+            <ul>
+                <li>20 Projects</li>
+                <li>Priority Support</li>
+                <li>50 GB Storage</li>
+                <li>Advanced Analytics</li>
+                <li>All Basic Features</li>
+            </ul>
+            <button class="choose">Get Started</button>
+        </article>
+
+        <article class="card">
+            <h2>Team</h2>
+            <p>Perfect for businesses</p>
+            <h1 class="price"
+                data-monthly="1999"
+                data-yearly="19190">₹1999</h1>
+            <p class="unit">per month</p>
+            <ul>
+                <li>Unlimited Projects</li>
+                <li>24/7 Support</li>
+                <li>200 GB Storage</li>
+                <li>Team Collaboration</li>
+                <li>Advanced Features</li>
+            </ul>
+            <button class="choose">Get Started</button>
+        </article>
+
+    </div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
